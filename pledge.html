@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Make a Pledge | Jeevora</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="nav">
+        <a href="index.html">
+            <img src="images/logo.png" alt="Jeevora Logo">
+        </a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#about">About Us</a></li>
+                <li><a href="index.html#guide">Donation Guide</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<section class="sec cream">
+    <div class="w" style="max-width:700px">
+
+        <div class="k">Jeevora · The Gift of Life</div>
+        <h2>Make Your Pledge</h2>
+
+        <p>
+            A small promise today can bring hope to someone tomorrow.
+            Express your commitment to spreading awareness about organ donation.
+        </p>
+
+        <form id="pledgeForm" novalidate>
+
+            <label for="pname">Full Name *</label>
+            <input type="text" id="pname" required>
+
+            <label for="pemail">Email Address *</label>
+            <input type="email" id="pemail" required>
+
+            <label for="pledge">My Pledge *</label>
+            <select id="pledge" required>
+                <option value="">Choose your pledge</option>
+                <option>I will learn about organ donation</option>
+                <option>I will spread awareness</option>
+                <option>I will discuss organ donation with my family</option>
+                <option>I will explore official donor registration</option>
+            </select>
+
+            <label for="pmessage">Your Message (Optional)</label>
+            <textarea id="pmessage" rows="4"
+                placeholder="Write your thoughts..."></textarea>
+
+            <button class="btn gr" type="submit">
+                Submit My Pledge
+            </button>
+
+            <p id="pledgeSuccess" style="display:none; color:#174c43; font-weight:bold;">
+                Thank you for making a pledge! Your commitment can inspire others.
+            </p>
+
+        </form>
+
+        <p class="note">
+            This is an educational demonstration pledge. It is not official
+            organ donor registration and does not register you as a donor.
+        </p>
+
+        <a class="btn co" href="index.html">Back to Home</a>
+
+    </div>
+</section>
+
+<script>
+document.getElementById("pledgeForm").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const name = document.getElementById("pname").value.trim();
+    const email = document.getElementById("pemail").value.trim();
+    const pledge = document.getElementById("pledge").value;
+
+    if (!name || !email || !pledge) {
+        alert("Please fill in all required fields.");
+        return;
+    }
+
+    document.getElementById("pledgeSuccess").style.display = "block";
+    this.reset();
+});
+</script>
+
+</body>
+</html>

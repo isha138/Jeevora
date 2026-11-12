@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donation Form | Jeevora</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="nav">
+            <a href="index.html">
+                <img src="images/logo.png" alt="Jeevora Logo">
+            </a>
+
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#about">About Us</a></li>
+                    <li><a href="index.html#guide">Donation Guide</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="sec cream">
+        <div class="w" style="max-width:650px">
+
+            <div class="k">Jeevora · The Gift of Life</div>
+
+            <h2>Express Your Interest</h2>
+
+            <p>
+                Share your interest in learning more about organ donation.
+            </p>
+
+            <form id="f1" novalidate>
+
+                <label for="n">Name *</label>
+                <input id="n" required>
+                <div class="err"></div>
+
+                <label for="e">Email *</label>
+                <input id="e" type="email" required>
+                <div class="err"></div>
+
+                <label for="i">Interest *</label>
+                <select id="i" required>
+                    <option value="">Choose a topic</option>
+                    <option>Learn more</option>
+                    <option>Talk to my family</option>
+                    <option>Pledge guidance</option>
+                </select>
+                <div class="err"></div>
+
+                <label for="ms">Message (optional)</label>
+                <textarea id="ms" rows="4"></textarea>
+
+                <button class="btn gr" type="submit">
+                    Send Interest
+                </button>
+
+                <div class="ok">
+                    Thank you! Demo form – no data was stored.
+                </div>
+
+            </form>
+
+            <p class="note">
+                This is an educational demonstration form, not official donor registration.
+            </p>
+
+            <a class="btn co" href="index.html">Back to Home</a>
+
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
